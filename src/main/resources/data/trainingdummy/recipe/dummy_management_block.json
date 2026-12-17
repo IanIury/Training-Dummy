@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S#S",
+    "#T#",
+    "S#S"
+  ],
+  "key": {
+    "S": {
+      "tag": "minecraft:stone_crafting_materials"
+    },
+    "#": {
+      "item": "minecraft:observer"
+    },
+    "T": {
+      "item": "trainingdummy:dummy_upgrade"
+    }
+  },
+  "result": {
+    "id": "trainingdummy:dummy_management_block",
+    "count": 1
+  }
+}

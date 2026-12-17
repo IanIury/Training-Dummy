@@ -1,0 +1,258 @@
+{
+  "credit": "Training Dummy Mod - Mini-Dummy Slime Hammer / Wrench Linker",
+  "texture_size": [64, 64],
+  "gui_light": "front",
+  "textures": {
+    "dummy": "trainingdummy:item/dummy_linker_dummy",
+    "slime": "trainingdummy:item/dummy_linker_slime",
+    "particle": "trainingdummy:item/dummy_linker_slime"
+  },
+  "elements": [
+    {
+      "name": "handle_pommel",
+      "from": [6.8, -3.5, 6.8],
+      "to": [9.2, -2.2, 9.2],
+      "faces": {
+        "north": { "uv": [6.5, 11.25, 7.0, 11.75], "texture": "#dummy" },
+        "east":  { "uv": [6.0, 11.25, 6.5, 11.75], "texture": "#dummy" },
+        "south": { "uv": [7.5, 11.25, 8.0, 11.75], "texture": "#dummy" },
+        "west":  { "uv": [7.0, 11.25, 7.5, 11.75], "texture": "#dummy" },
+        "up":    { "uv": [6.5, 8.25, 7.0, 8.75], "texture": "#dummy" },
+        "down":  { "uv": [7.0, 8.25, 7.5, 8.75], "texture": "#dummy" }
+      }
+    },
+    {
+      "name": "wooden_handle_post",
+      "from": [7.15, -2.3, 7.15],
+      "to": [8.85, 8.7, 8.85],
+      "faces": {
+        "north": { "uv": [6.5, 8.75, 7.0, 11.75], "texture": "#dummy" },
+        "east":  { "uv": [6.0, 8.75, 6.5, 11.75], "texture": "#dummy" },
+        "south": { "uv": [7.5, 8.75, 8.0, 11.75], "texture": "#dummy" },
+        "west":  { "uv": [7.0, 8.75, 7.5, 11.75], "texture": "#dummy" },
+        "up":    { "uv": [6.5, 8.25, 7.0, 8.75], "texture": "#dummy" },
+        "down":  { "uv": [7.0, 8.25, 7.5, 8.75], "texture": "#dummy" }
+      }
+    },
+    {
+      "name": "mini_dummy_torso",
+      "from": [5.6, 8.5, 6.6],
+      "to": [10.4, 14.3, 9.4],
+      "faces": {
+        "north": { "uv": [1.0, 9.25, 3.0, 12.25], "texture": "#dummy" },
+        "east":  { "uv": [0.0, 9.25, 1.0, 12.25], "texture": "#dummy" },
+        "south": { "uv": [4.0, 9.25, 6.0, 12.25], "texture": "#dummy" },
+        "west":  { "uv": [3.0, 9.25, 4.0, 12.25], "texture": "#dummy" },
+        "up":    { "uv": [1.0, 8.25, 3.0, 9.25], "texture": "#dummy" },
+        "down":  { "uv": [3.0, 8.25, 5.0, 9.25], "texture": "#dummy" }
+      }
+    },
+    {
+      "name": "mini_dummy_neck",
+      "from": [7.3, 14.1, 7.3],
+      "to": [8.7, 15.1, 8.7],
+      "faces": {
+        "north": { "uv": [8.5, 12.25, 9.0, 12.75], "texture": "#dummy" },
+        "east":  { "uv": [8.0, 12.25, 8.5, 12.75], "texture": "#dummy" },
+        "south": { "uv": [9.5, 12.25, 10.0, 12.75], "texture": "#dummy" },
+        "west":  { "uv": [9.0, 12.25, 9.5, 12.75], "texture": "#dummy" },
+        "up":    { "uv": [8.5, 11.75, 9.0, 12.25], "texture": "#dummy" },
+        "down":  { "uv": [9.0, 11.75, 9.5, 12.25], "texture": "#dummy" }
+      }
+    },
+    {
+      "name": "mini_dummy_head",
+      "from": [6.0, 14.9, 6.0],
+      "to": [10.0, 18.9, 10.0],
+      "faces": {
+        "north": { "uv": [10.0, 6.25, 12.0, 8.25], "texture": "#dummy" },
+        "east":  { "uv": [8.0, 6.25, 10.0, 8.25], "texture": "#dummy" },
+        "south": { "uv": [14.0, 6.25, 16.0, 8.25], "texture": "#dummy" },
+        "west":  { "uv": [12.0, 6.25, 14.0, 8.25], "texture": "#dummy" },
+        "up":    { "uv": [10.0, 4.25, 12.0, 6.25], "texture": "#dummy" },
+        "down":  { "uv": [12.0, 4.25, 14.0, 6.25], "texture": "#dummy" }
+      }
+    },
+    {
+      "name": "mini_dummy_stem",
+      "from": [7.55, 18.7, 7.55],
+      "to": [8.45, 20.5, 8.45],
+      "rotation": { "angle": -22.5, "axis": "z", "origin": [8.0, 18.9, 8.0] },
+      "faces": {
+        "north": { "uv": [6.5, 9.0, 7.0, 10.5], "texture": "#dummy" },
+        "east":  { "uv": [6.0, 9.0, 6.5, 10.5], "texture": "#dummy" },
+        "south": { "uv": [7.5, 9.0, 8.0, 10.5], "texture": "#dummy" },
+        "west":  { "uv": [7.0, 9.0, 7.5, 10.5], "texture": "#dummy" },
+        "up":    { "uv": [6.5, 8.25, 7.0, 8.75], "texture": "#dummy" },
+        "down":  { "uv": [7.0, 8.25, 7.5, 8.75], "texture": "#dummy" }
+      }
+    },
+    {
+      "name": "left_shoulder_peg",
+      "from": [4.2, 11.4, 7.3],
+      "to": [5.7, 12.8, 8.7],
+      "faces": {
+        "north": { "uv": [10.0, 11.75, 10.75, 12.25], "texture": "#dummy" },
+        "east":  { "uv": [10.0, 11.75, 10.5, 12.25], "texture": "#dummy" },
+        "south": { "uv": [10.0, 11.75, 10.75, 12.25], "texture": "#dummy" },
+        "west":  { "uv": [10.0, 11.75, 10.5, 12.25], "texture": "#dummy" },
+        "up":    { "uv": [10.0, 11.75, 10.75, 12.25], "texture": "#dummy" },
+        "down":  { "uv": [10.0, 11.75, 10.75, 12.25], "texture": "#dummy" }
+      }
+    },
+    {
+      "name": "right_shoulder_peg",
+      "from": [10.3, 11.4, 7.3],
+      "to": [11.8, 12.8, 8.7],
+      "faces": {
+        "north": { "uv": [11.5, 11.75, 12.25, 12.25], "texture": "#dummy" },
+        "east":  { "uv": [11.5, 11.75, 12.0, 12.25], "texture": "#dummy" },
+        "south": { "uv": [11.5, 11.75, 12.25, 12.25], "texture": "#dummy" },
+        "west":  { "uv": [11.5, 11.75, 12.0, 12.25], "texture": "#dummy" },
+        "up":    { "uv": [11.5, 11.75, 12.25, 12.25], "texture": "#dummy" },
+        "down":  { "uv": [11.5, 11.75, 12.25, 12.25], "texture": "#dummy" }
+      }
+    },
+    {
+      "name": "left_slimeball_core",
+      "from": [0.9, 10.2, 6.1],
+      "to": [4.7, 14.0, 9.9],
+      "faces": {
+        "north": { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "east":  { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "south": { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "west":  { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "up":    { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "down":  { "uv": [1, 1, 15, 15], "texture": "#slime" }
+      }
+    },
+    {
+      "name": "left_slimeball_bulge_x",
+      "from": [0.5, 10.8, 6.7],
+      "to": [5.1, 13.4, 9.3],
+      "faces": {
+        "north": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "east":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "west":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#slime" }
+      }
+    },
+    {
+      "name": "left_slimeball_bulge_y",
+      "from": [1.5, 9.8, 6.7],
+      "to": [4.1, 14.4, 9.3],
+      "faces": {
+        "north": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "east":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "west":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#slime" }
+      }
+    },
+    {
+      "name": "left_slimeball_bulge_z",
+      "from": [1.5, 10.8, 5.7],
+      "to": [4.1, 13.4, 10.3],
+      "faces": {
+        "north": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "east":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "west":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#slime" }
+      }
+    },
+    {
+      "name": "right_slimeball_core",
+      "from": [11.3, 10.2, 6.1],
+      "to": [15.1, 14.0, 9.9],
+      "faces": {
+        "north": { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "east":  { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "south": { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "west":  { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "up":    { "uv": [1, 1, 15, 15], "texture": "#slime" },
+        "down":  { "uv": [1, 1, 15, 15], "texture": "#slime" }
+      }
+    },
+    {
+      "name": "right_slimeball_bulge_x",
+      "from": [10.9, 10.8, 6.7],
+      "to": [15.5, 13.4, 9.3],
+      "faces": {
+        "north": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "east":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "west":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#slime" }
+      }
+    },
+    {
+      "name": "right_slimeball_bulge_y",
+      "from": [11.9, 9.8, 6.7],
+      "to": [14.5, 14.4, 9.3],
+      "faces": {
+        "north": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "east":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "west":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#slime" }
+      }
+    },
+    {
+      "name": "right_slimeball_bulge_z",
+      "from": [11.9, 10.8, 5.7],
+      "to": [14.5, 13.4, 10.3],
+      "faces": {
+        "north": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "east":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "south": { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "west":  { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "up":    { "uv": [2, 2, 14, 14], "texture": "#slime" },
+        "down":  { "uv": [2, 2, 14, 14], "texture": "#slime" }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [12, 0, 0],
+      "translation": [0, 4.2, 1.0],
+      "scale": [0.68, 0.68, 0.68]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [12, 0, 0],
+      "translation": [0, 4.2, 1.0],
+      "scale": [0.68, 0.68, 0.68]
+    },
+    "firstperson_righthand": {
+      "rotation": [8, -22, 6],
+      "translation": [1.4, 2.5, 0.4],
+      "scale": [0.58, 0.58, 0.58]
+    },
+    "firstperson_lefthand": {
+      "rotation": [8, 22, -6],
+      "translation": [1.4, 2.5, 0.4],
+      "scale": [0.58, 0.58, 0.58]
+    },
+    "ground": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 3.0, 0],
+      "scale": [0.54, 0.54, 0.54]
+    },
+    "gui": {
+      "rotation": [18, 152, -26],
+      "translation": [-0.3, -0.4, 0],
+      "scale": [0.74, 0.74, 0.74]
+    },
+    "fixed": {
+      "rotation": [0, 180, -24],
+      "translation": [0, -0.5, 0],
+      "scale": [0.76, 0.76, 0.76]
+    }
+  }
+}

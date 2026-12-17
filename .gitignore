@@ -1,0 +1,39 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Gradle / Kotlin caches & build outputs
+.gradle/
+.kotlin/
+build/
+
+# IntelliJ IDEA / Eclipse / VSCode
+out/
+.idea/
+.idea_modules/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+
+# Minecraft runtime / logs / crash reports
+run/
+logs/
+crash-reports/
+*.log
+hs_err_pid*
+replay_pid*
+
+# Local test JARs (keep Gradle wrapper JAR)
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Reference / scratch folders
+reference/
+legacy/
+old/
+*.tmp
+*.bak

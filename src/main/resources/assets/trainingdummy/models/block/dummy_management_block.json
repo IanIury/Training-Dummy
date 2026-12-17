@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "trainingdummy:block/dummy_management_block"
+  }
+}

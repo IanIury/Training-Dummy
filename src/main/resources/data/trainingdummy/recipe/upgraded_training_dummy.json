@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "trainingdummy:training_dummy" },
+    { "item": "trainingdummy:dummy_upgrade" }
+  ],
+  "result": {
+    "id": "trainingdummy:upgraded_training_dummy",
+    "count": 1
+  }
+}
